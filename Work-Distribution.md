@@ -6,7 +6,7 @@
 * UI Testing of Update and Delete
 * Unit Testing
 * Continuous Integration Testing
-* Create Javadoc
+* Create Javadoc and host at https://pushanweb.github.io/CardiacRecorder/
 
 ## Parvej Mia (Roll: 1807081)
 * Home Activity and its design
